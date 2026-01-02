@@ -1,0 +1,14 @@
+
+<svg width="512" height="512" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+        <linearGradient id="zenithalGradient" x1="100" y1="0" x2="100" y2="200" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#FFB347"/>
+            <stop offset="40%" stop-color="#CC7722"/>
+            <stop offset="100%" stop-color="#8B4513"/>
+        </linearGradient>
+    </defs>
+    <path d="M 100 20 L 180 100 L 120 100 L 80 60 Z" fill="url(#zenithalGradient)"/>
+    <path d="M 100 180 L 20 100 L 80 100 L 120 140 Z" fill="url(#zenithalGradient)"/>
+    <path d="M 100 92 L 108 100 L 100 108 L 92 100 Z" fill="#121212" />
+    <path d="M 100 95 L 105 100 L 100 105 L 95 100 Z" fill="#FFB347"/>
+</svg>

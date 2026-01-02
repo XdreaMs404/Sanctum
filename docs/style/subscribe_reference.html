@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html class="dark" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Sanctum - Abonnement</title>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Spline+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#CC7722", // Rich copper / Bronze hue
+                        "primary-hover": "#e68a2e", // Slightly lighter for hover states
+                        "background-light": "#f6f8f7", // Unused
+                        "background-dark": "#121212", // Deep almost pure black
+                        "surface-dark": "#1E1E1E", // Subtle contrast from pure black
+                        "border-dark": "#332a22", // Dark brown/copper tint border
+                        "text-dim": "#D4C7B5", // Light tan
+                        "text-muted": "#8A8175", // Darker tan for less important text
+                    },
+                    fontFamily: {
+                        "display": ["Spline Sans", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-white min-h-screen flex flex-col antialiased selection:bg-primary selection:text-black">
+<div class="relative flex flex-col h-full grow">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-b-border-dark px-10 py-5 bg-background-dark/90 backdrop-blur-md sticky top-0 z-50">
+<div class="flex items-center gap-4 text-white">
+<div class="size-6 text-primary">
+<svg class="w-full h-full" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M42.4379 44C42.4379 44 36.0744 33.9038 41.1692 24C46.8624 12.9336 42.2078 4 42.2078 4L7.01134 4C7.01134 4 11.6577 12.932 5.96912 23.9969C0.876273 33.9029 7.27094 44 7.27094 44L42.4379 44Z" fill="currentColor"></path>
+</svg>
+</div>
+<h2 class="text-white text-xl font-bold leading-tight tracking-wide">Sanctum</h2>
+</div>
+<div class="flex items-center gap-4">
+<button class="hidden sm:flex text-text-dim hover:text-white text-sm font-medium transition-colors">
+                    Help
+                </button>
+<div class="size-8 rounded-full bg-surface-dark border border-border-dark flex items-center justify-center text-text-dim hover:text-primary transition-colors cursor-pointer">
+<span class="material-symbols-outlined text-lg">person</span>
+</div>
+</div>
+</header>
+<main class="flex-1 flex flex-col items-center justify-center py-12 px-4 sm:px-6 lg:px-8 relative overflow-hidden">
+<div class="absolute top-0 left-1/2 -translate-x-1/2 w-[600px] h-[600px] bg-primary/10 rounded-full blur-[120px] pointer-events-none"></div>
+<div class="layout-content-container flex flex-col max-w-[1024px] w-full gap-8 z-10">
+<div class="flex flex-col items-center text-center gap-4 mb-4">
+<h1 class="text-white text-4xl sm:text-5xl font-bold leading-tight tracking-tight">
+                        Unlock the Full <span class="text-primary drop-shadow-[0_0_15px_rgba(204,119,34,0.3)]">Sanctum</span>
+</h1>
+<p class="text-text-dim text-lg font-normal max-w-lg">
+                        Choose the power level that fits your workflow. Experience enhanced privacy and faster generation.
+                    </p>
+</div>
+<div class="flex justify-center mb-6">
+<div class="flex items-center justify-center rounded-full bg-surface-dark border border-border-dark p-1.5 relative shadow-inner shadow-black/40">
+<label class="cursor-pointer relative z-10 px-6 py-2 rounded-full transition-all duration-300 has-[:checked]:text-white text-text-dim hover:text-white">
+<span class="text-sm font-semibold">Monthly</span>
+<input class="invisible w-0 absolute" name="billing" type="radio" value="Monthly"/>
+</label>
+<label class="cursor-pointer relative z-10 px-6 py-2 rounded-full transition-all duration-300 has-[:checked]:bg-[#2c241b] has-[:checked]:shadow-[0_2px_10px_rgba(0,0,0,0.3)] has-[:checked]:text-primary text-text-dim hover:text-white border border-transparent has-[:checked]:border-primary/20">
+<span class="text-sm font-semibold flex items-center gap-2">
+                                Yearly
+                                <span class="hidden sm:inline-block bg-primary/20 text-primary-hover text-[10px] font-bold px-2 py-0.5 rounded-full uppercase tracking-wider">Save 20%</span>
+</span>
+<input checked="" class="invisible w-0 absolute" name="billing" type="radio" value="Yearly"/>
+</label>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-stretch">
+<div class="group relative flex flex-col gap-6 rounded-2xl border border-border-dark bg-surface-dark/40 backdrop-blur-sm p-8 transition-all duration-300 hover:border-primary/30 hover:bg-surface-dark/60">
+<div class="flex flex-col gap-2">
+<h3 class="text-white text-xl font-bold">Plus</h3>
+<div class="flex items-baseline gap-1">
+<span class="text-white text-5xl font-bold tracking-tight">€9</span>
+<span class="text-text-dim text-base font-medium">/mo</span>
+</div>
+<p class="text-text-dim text-sm mt-2">Perfect for individuals getting started with AI privacy.</p>
+</div>
+<div class="h-px bg-border-dark w-full my-2"></div>
+<div class="flex flex-col gap-4 flex-1">
+<div class="flex items-center gap-3 text-sm text-text-dim">
+<span class="material-symbols-outlined text-primary text-[20px]">check_circle</span>
+<span>Unlimited Chat</span>
+</div>
+<div class="flex items-center gap-3 text-sm text-text-dim">
+<span class="material-symbols-outlined text-primary text-[20px]">check_circle</span>
+<span>Standard Speed</span>
+</div>
+<div class="flex items-center gap-3 text-sm text-text-dim">
+<span class="material-symbols-outlined text-primary text-[20px]">check_circle</span>
+<span>Ghost Mode Access</span>
+</div>
+<div class="flex items-center gap-3 text-sm text-text-muted">
+<span class="material-symbols-outlined text-[20px]">lock</span>
+<span>Code Interpreter</span>
+</div>
+</div>
+<button class="w-full cursor-pointer rounded-full h-12 px-6 bg-transparent border border-border-dark hover:border-primary text-white hover:text-primary transition-all duration-200 text-sm font-bold tracking-wide mt-auto">
+                            Select Plus
+                        </button>
+</div>
+<div class="group relative flex flex-col gap-6 rounded-2xl border border-primary/50 bg-[#1a1510] p-8 shadow-[0_0_40px_-10px_rgba(204,119,34,0.15)] transition-all duration-300 hover:shadow-[0_0_60px_-10px_rgba(204,119,34,0.25)] hover:border-primary transform hover:-translate-y-1">
+<div class="absolute -top-3 right-8 bg-primary text-black text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider shadow-[0_4px_12px_rgba(204,119,34,0.4)]">
+                            Most Popular
+                        </div>
+<div class="flex flex-col gap-2">
+<h3 class="text-white text-xl font-bold flex items-center gap-2">
+                                Pro
+                                <span class="material-symbols-outlined text-primary text-lg" style="font-variation-settings: 'FILL' 1;">bolt</span>
+</h3>
+<div class="flex items-baseline gap-1">
+<span class="text-white text-5xl font-bold tracking-tight">€19</span>
+<span class="text-text-dim text-base font-medium">/mo</span>
+</div>
+<p class="text-text-dim text-sm mt-2">For power users requiring maximum performance and tools.</p>
+</div>
+<div class="h-px bg-border-dark w-full my-2 opacity-50"></div>
+<div class="flex flex-col gap-4 flex-1">
+<div class="flex items-center gap-3 text-sm text-white font-medium">
+<span class="material-symbols-outlined text-primary text-[20px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span>Everything in Plus</span>
+</div>
+<div class="flex items-center gap-3 text-sm text-white font-medium">
+<span class="material-symbols-outlined text-primary text-[20px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span>Code Interpreter</span>
+</div>
+<div class="flex items-center gap-3 text-sm text-white font-medium">
+<span class="material-symbols-outlined text-primary text-[20px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span>Image Generation (DALL-E 3)</span>
+</div>
+<div class="flex items-center gap-3 text-sm text-white font-medium">
+<span class="material-symbols-outlined text-primary text-[20px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span>Priority Speed</span>
+</div>
+<div class="flex items-center gap-3 text-sm text-white font-medium">
+<span class="material-symbols-outlined text-primary text-[20px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span>Early Access to New Features</span>
+</div>
+</div>
+<button class="w-full cursor-pointer rounded-full h-12 px-6 bg-gradient-to-r from-primary to-[#b86c1f] hover:to-primary text-black shadow-[0_4px_20px_rgba(204,119,34,0.3)] hover:shadow-[0_6px_30px_rgba(204,119,34,0.5)] transition-all duration-300 text-sm font-bold tracking-wide mt-auto border border-transparent">
+                            Upgrade to Pro
+                        </button>
+</div>
+</div>
+<div class="mt-8 text-center flex flex-col items-center gap-2 opacity-60 hover:opacity-100 transition-opacity">
+<p class="text-text-dim text-xs font-normal flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px]">lock</span>
+                        End-to-end encrypted payment processing. Secured by Stripe.
+                    </p>
+<div class="flex gap-4 mt-2">
+<a class="text-text-dim text-xs hover:text-primary hover:underline" href="#">Terms of Service</a>
+<a class="text-text-dim text-xs hover:text-primary hover:underline" href="#">Privacy Policy</a>
+</div>
+</div>
+</div>
+</main>
+</div>
+<div class="fixed inset-0 pointer-events-none opacity-[0.03]" data-alt="Subtle grid pattern overlay" style="background-image: url('data:image/svg+xml,%3Csvg width=\'60\' height=\'60\' viewBox=\'0 0 60 60\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cg fill=\'none\' fill-rule=\'evenodd\'%3E%3Cg fill=\'%23ffffff\' fill-opacity=\'1\'%3E%3Cpath d=\'M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z\'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E'); z-index: 0;"></div>
+</body></html>
