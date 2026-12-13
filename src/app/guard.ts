@@ -2,7 +2,7 @@
  * Route Guards — Sanctum
  * 
  * Determines where "/" should redirect based on auth state.
- * Per SANCTUM_CONTEXT.md:
+ * Per the product spec:
  * - Not logged → /auth
  * - Logged, no subscription → /subscribe
  * - Logged + subscription → /chat/new
